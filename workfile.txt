@@ -1,0 +1,25 @@
+<h1>Welcome to MERN session</h1>
+    <img src="vite.svg" alt="Vite Logo" />
+    <br></br>
+    <img src="react.svg" alt="React Logo" />
+    <ClassComp></ClassComp>
+    <FunctionalComponentEg />
+    <FunctionalComponentown />
+    <Props dept1="CSE" dept2="IT" dept3="AIDS" dept4="AIML" />
+    <StateEg /> 
+    
+const Navbar = () => {
+  return (
+    <nav>
+      <li> Home</li>
+      <li> Learning React</li>
+      <li> Hooks</li>
+      <li> Contact</li>
+      <li> Login</li>
+    </nav>
+  );
+};
+export default Navbar;
+
+
+mongodb+srv://leelakarthik1988:Karthik87@vcetit.qonv0m6.mongodb.net/
